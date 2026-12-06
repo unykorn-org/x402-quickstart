@@ -1,0 +1,12 @@
+{
+  "name": "x402-quickstart",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "node --test && node bin/cli.mjs doctor --offline",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
