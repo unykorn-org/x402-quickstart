@@ -1,0 +1,35 @@
+{
+  "name": "x402-quickstart",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 22 ESM CLI and Codespaces quickstart for Genesis402 x402/L402 endpoints and MCP configuration",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "x402-quickstart": "bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node bin/cli.mjs doctor",
+    "doctor:offline": "node bin/cli.mjs doctor --offline --json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unykorn-org/x402-quickstart.git"
+  },
+  "homepage": "https://unykorn.org",
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "l402",
+    "mcp",
+    "genesis402",
+    "unykorn",
+    "non-custodial"
+  ]
+}
