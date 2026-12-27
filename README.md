@@ -3,7 +3,7 @@
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/unykorn-org/x402-quickstart)
 [![CI](https://github.com/unykorn-org/x402-quickstart/actions/workflows/ci.yml/badge.svg)](https://github.com/unykorn-org/x402-quickstart/actions/workflows/ci.yml)
 [![Security Scan](https://github.com/unykorn-org/x402-quickstart/actions/workflows/security-scan.yml/badge.svg)](https://github.com/unykorn-org/x402-quickstart/actions/workflows/security-scan.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: all rights reserved](https://img.shields.io/badge/License-all%20rights%20reserved-blue.svg)](LICENSE)
 
 Zero-dependency Node.js 22 ESM CLI and Codespaces quickstart for probing UnyKorn and Genesis402 x402/L402 endpoints and generating copy-paste MCP client configurations.
 
